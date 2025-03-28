@@ -1,0 +1,19 @@
+This page holds the Meeting Minutes of our Sprints.
+
+There are three types of sprints
+
+* New Sprints (Even Weeks)
+* Mid Sprints (Odd Weeks)
+* Quarter Sprints (Informal Wednesday Meetings)
+
+[NewSprintMeetingMinutes_DavidHong_04032025.docx](https://github.com/user-attachments/files/19500518/NewSprintMeetingMinutes_DavidHong_04032025.docx)
+
+[MeetingMinutes_HarrisonArmstrong_11032025.docx](https://github.com/user-attachments/files/19500515/MeetingMinutes_HarrisonArmstrong_11032025.docx)
+
+[MidSprintMeetingMinutes_HarrisonArmstrong_14032025.docx](https://github.com/user-attachments/files/19500516/MidSprintMeetingMinutes_HarrisonArmstrong_14032025.docx)
+
+[NewSprintMeetingMinutes_HarrisonArmstrong_21032024.docx](https://github.com/user-attachments/files/19500519/NewSprintMeetingMinutes_HarrisonArmstrong_21032024.docx)
+
+[QuarterSprintMeetingMinutes_HarrisonArmstrong_26032024_.docx](https://github.com/user-attachments/files/19500520/QuarterSprintMeetingMinutes_HarrisonArmstrong_26032024_.docx)
+
+[MidSprintMeetingMinutes_HarrisonArmstrong_28032025.docx](https://github.com/user-attachments/files/19500517/MidSprintMeetingMinutes_HarrisonArmstrong_28032025.docx)
