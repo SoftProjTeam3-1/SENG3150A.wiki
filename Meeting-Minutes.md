@@ -31,3 +31,5 @@ There are three types of sprints
 
 [NewSprintMeeting_HarrisonArmstrong_02052025.docx](https://github.com/user-attachments/files/20009442/NewSprintMeeting_HarrisonArmstrong_02052025.docx)
 
+[QuarterSprintMeeting_HarrisonArmstrong_07052025.docx](https://github.com/user-attachments/files/20075019/QuarterSprintMeeting_HarrisonArmstrong_07052025.docx)
+
