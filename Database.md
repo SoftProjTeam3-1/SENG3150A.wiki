@@ -9,3 +9,5 @@ ER Diagrams (.pdf):
 Relational Mapping:
 
 [HarrisonArmstrong_09042025_Relational Model.docx](https://github.com/user-attachments/files/19651490/HarrisonArmstrong_09042025_Relational.Model.docx)
+
+Activity Diagrams (.pdf):
