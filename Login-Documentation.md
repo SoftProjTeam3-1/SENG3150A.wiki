@@ -13,3 +13,10 @@ UWE Models:
 
 
 ***
+
+UML Models:
+
+[HarrisonArmstrong_09052025_UserLoginSequence.pdf](https://github.com/user-attachments/files/20113932/HarrisonArmstrong_09052025_UserLoginSequence.pdf)
+
+
+***
