@@ -1,0 +1,1 @@
+https://www.figma.com/design/KgpAMrjJk1KrwM8qs1yKah/Login-Register-SoftProj1?node-id=0-1&t=d0Frc9x6YPxNky3p-1
