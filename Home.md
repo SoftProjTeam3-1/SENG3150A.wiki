@@ -9,3 +9,6 @@ It will contain diagrams, models, documentation etc. to communicate our developm
 Requirements Elicitation Document:
 
 [InitialRequirementsCollab.docx](https://github.com/user-attachments/files/20538897/InitialRequirementsCollab.docx)
+
+# The Git Project Link
+https://github.com/users/Bountable/projects/2
