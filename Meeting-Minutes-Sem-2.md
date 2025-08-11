@@ -1,1 +1,3 @@
 [HarrisonArmstrong_NewSprintMeeting01082025.docx](https://github.com/user-attachments/files/21548335/HarrisonArmstrong_NewSprintMeeting01082025.docx)
+
+[HarrisonArmstrong_MidSprintMeeting_08082025.docx](https://github.com/user-attachments/files/21709810/HarrisonArmstrong_MidSprintMeeting_08082025.docx)
