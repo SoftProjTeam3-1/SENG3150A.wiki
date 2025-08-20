@@ -11,4 +11,4 @@ Requirements Elicitation Document:
 [InitialRequirementsCollab.docx](https://github.com/user-attachments/files/20538897/InitialRequirementsCollab.docx)
 
 # The Git Project Link
-https://github.com/users/Bountable/projects/2
+https://github.com/orgs/SoftProjTeam3-1/projects
