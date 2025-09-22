@@ -14,3 +14,5 @@
 [HarrisonArmstrong_NewSprintMeeting05092025.docx](https://github.com/user-attachments/files/22166056/HarrisonArmstrong_NewSprintMeeting05092025.docx)
 
 [HarrisonArmstrong_MidSprintMeeting12092025.docx](https://github.com/user-attachments/files/22317668/HarrisonArmstrong_MidSprintMeeting12092025.docx)
+
+[HarrisonArmstrong_EndSprintMeeting19092025.docx](https://github.com/user-attachments/files/22457695/HarrisonArmstrong_EndSprintMeeting19092025.docx)
