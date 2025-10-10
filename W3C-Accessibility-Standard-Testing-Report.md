@@ -14,4 +14,4 @@ The code needed within the project to run an Axe test is commented out to allow 
 The report below shows 17 issues in the branch "Mailslurp Still working. Found Bug with reset password" which is the latest branch that has fixed cypress tests, report coverage, and Axe working. It shows 17 issues where 16 are colour contrast issues and 1 HTML list issue.
 
 <img width="627" height="157" alt="image" src="https://github.com/user-attachments/assets/41f325b5-a047-44f7-afbd-9d408a5a42cd" />
-<img width="727" height="157" alt="image" src="https://github.com/user-attachments/assets/ca643b83-8772-4dcf-a673-2467d50d7f8b" />
+<img width="727" height="127" alt="image" src="https://github.com/user-attachments/assets/ca643b83-8772-4dcf-a673-2467d50d7f8b" />
