@@ -33,4 +33,4 @@ Pages and Components that requires new colours
 - Enter and Back button in Register Page
 - "Email is required", "Please enter a valid email address", "Password is required", "Password must include a special character", and other list elements in Register Page that checks user input.
 
-The other issue found through Axe test is the lists made in the dashboard where '<ul> and <ol> must only directly contain <li>, <script> or <template> elements'.
+The other issue found through Axe test is the lists made in the dashboard where `<ul> and <ol> must only directly contain <li>, <script> or <template> elements`.
