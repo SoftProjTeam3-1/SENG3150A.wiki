@@ -11,4 +11,5 @@ The code needed within the project to run an Axe test is commented out to allow 
 2. Run `npx cypress run --headed --browser=chrome in another terminal`
 
 # Testing Results
+The report below shows 17 issues in the branch "Mailslurp Still working. Found Bug with reset password" which is the latest branch that has fixed cypress tests, report coverage, and Axe working. It shows 17 issues where 16 are colour contrast issues and 1 HTML list issue.
 <img width="627" height="157" alt="image" src="https://github.com/user-attachments/assets/41f325b5-a047-44f7-afbd-9d408a5a42cd" />
