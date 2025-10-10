@@ -21,3 +21,14 @@ Some common colors that need changing are:
 - Orange and redish whites and pinkish whites
 - Different Shades of whites
 - White and green
+- Whites and reds
+
+Pages and Components that requires new colours
+- The enter button in the Login Page
+- The heading of the dashboard
+- The heading of manage activity
+- Toastify Elements in all pages
+- Submit button in Forget Password Page
+- Back button in Forget Password Page
+- Enter and Back button in Register Page
+- "Email is required", "Please enter a valid email address", "Password is required", "Password must include a special character", and other list elements in Register Page that checks user input.
