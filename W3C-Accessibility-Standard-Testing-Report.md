@@ -11,4 +11,4 @@ The code needed within the project to run an Axe test is commented out to allow 
 2. Run `npx cypress run --headed --browser=chrome in another terminal`
 
 # Testing Results
-<img width="2308" height="627" alt="image" src="https://github.com/user-attachments/assets/41f325b5-a047-44f7-afbd-9d408a5a42cd" />
+<img width="1254" height="314" alt="image" src="https://github.com/user-attachments/assets/41f325b5-a047-44f7-afbd-9d408a5a42cd" />
