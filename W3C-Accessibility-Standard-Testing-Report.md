@@ -19,16 +19,16 @@ The report below shows 17 issues in the branch "Mailslurp Still working. Found B
 
 Some common colors that need changing are:
 - Whites and Oranges
-<img width="738" height="108" alt="image" src="https://github.com/user-attachments/assets/be5108f8-b40a-4474-9f9e-3bd0c955f9f2" />
+<img width="344" height="54" alt="image" src="https://github.com/user-attachments/assets/be5108f8-b40a-4474-9f9e-3bd0c955f9f2" />
 
 - Orange and redish whites and pinkish whites
 - Different Shades of whites
 - White and green
-<img width="679" height="190" alt="image" src="https://github.com/user-attachments/assets/a0bf0b4a-f92a-4a27-8140-a3dfdb3a339d" />
+<img width="339" height="90" alt="image" src="https://github.com/user-attachments/assets/a0bf0b4a-f92a-4a27-8140-a3dfdb3a339d" />
 
 
 - Whites and reds
-<img width="678" height="89" alt="image" src="https://github.com/user-attachments/assets/9c63e833-758f-4518-9394-f1f35d5619a0" />
+<img width="339" height="44" alt="image" src="https://github.com/user-attachments/assets/9c63e833-758f-4518-9394-f1f35d5619a0" />
 
 
 Pages and Components that requires new colours
