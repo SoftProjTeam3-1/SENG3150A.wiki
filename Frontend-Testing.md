@@ -1,6 +1,5 @@
 # How the Frontend testing was implemented
-
-<img width="745" height="759" alt="image" src="https://github.com/user-attachments/assets/fbc72b0e-62b1-4e00-8984-83c2f7e1e4e8" />
+Cypress why?
 
 # User Story E2e tests implemented
 ## Activity Manager
@@ -17,3 +16,5 @@
 - Resetting the password does not currently work on main
 ## Dashboard
 - Are currently being developed
+
+<img width="745" height="759" alt="image" src="https://github.com/user-attachments/assets/fbc72b0e-62b1-4e00-8984-83c2f7e1e4e8" />
