@@ -19,6 +19,7 @@ The report below shows 17 issues in the branch "Mailslurp Still working. Found B
 
 Some common colors that need changing are:
 - Whites and Oranges
+<img width="738" height="108" alt="image" src="https://github.com/user-attachments/assets/be5108f8-b40a-4474-9f9e-3bd0c955f9f2" />
 - Orange and redish whites and pinkish whites
 - Different Shades of whites
 - White and green
