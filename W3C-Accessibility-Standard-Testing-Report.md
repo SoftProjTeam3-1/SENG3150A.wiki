@@ -7,8 +7,9 @@ The code needed within the project to run an Axe test is commented out to allow 
 - In e2e.js a TODO is also labeled there
 
 ## Cmd Lines to Run the test
-1. Run the front end with `npm run dev`
-2. Run `npx cypress run --headed --browser=chrome in another terminal`
+1. Run backend through main.java
+2. Run the front end with `npm run dev`
+3. Run `npx cypress run --headed --browser=chrome in another terminal`
 
 # Testing Results
 The report below shows 17 issues in the branch "Mailslurp Still working. Found Bug with reset password" which is the latest branch that has fixed cypress tests, report coverage, and Axe working. It shows 17 issues where 16 are colour contrast issues and 1 HTML list issue.
