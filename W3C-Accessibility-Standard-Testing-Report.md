@@ -1,5 +1,5 @@
 # Accessibility Testing within the Project
-The third party used to assess the web application (WA) against [W3C Accessibility Standards (WAS)](https://www.w3.org/WAI/standards-guidelines/) is Axe, a development tool developed and maintained by [Deque Systems](https://www.deque.com/axe/devtools/). Axe uses cypress tests to generate a report on the project to see if it meets the WAS. The report will be generated in the Axe Developer Hub under the Dayvit's Github account.
+The third party used to assess the web application's (WA) against [W3C Accessibility Standards (WAS)](https://www.w3.org/WAI/standards-guidelines/) is Axe, a development tool developed and maintained by [Deque Systems](https://www.deque.com/axe/devtools/). Axe uses cypress tests to generate a report on the project to see if it meets the WAS. This was chosen due to it's simplistic integration into the React frontend. The report will be generated in the Axe Developer Hub under the Dayvit's Github account.
 # How to Run the Test
 The code needed within the project to run an Axe test is commented out to allow Cypress Coverage Report (CCR) to function as it runs on Electron and the Axe can only report on chromium cypress tests.
 ## Code that needs to be enabled to run Axe
