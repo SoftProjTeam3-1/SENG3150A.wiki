@@ -13,6 +13,7 @@
 - Login with existing user (Student Mendes account)
 - Register with (Joe Bloggs) 
 ## Password Reset
-- 
+- Currently only sending and verifying the code is working
+- Resetting the password does not currently work on main
 ## Dashboard
-- 
+- Are currently being developed
