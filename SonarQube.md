@@ -1,3 +1,15 @@
+# Why SonarQube?
+SonarQube was chosen as it was one of the exemplar technologies listed in the specification of the maintenance section of the assignment. Additionally, SonarQube has been talked about briefly throughout course content positioning the team to consider it more thoroughly. If you wish to run sonarqube on your device please follow the tutorial below:
+
+https://www.freecodecamp.org/news/how-to-improve-your-code-quality-with-sonarqube/
+
+Please Note: 
+* Skip any steps regarding changing any source code such as configuration files, these edits have been made for you and actually differ from the tutorial.
+* Set your sonar_token as an environment variable in your terminal before running the application. 
+
+
+***
+
 
 # Overall Report:
 <img width="1449" height="580" alt="image" src="https://github.com/user-attachments/assets/36e03a2c-29ed-40a9-affc-6d09469770e8" />
