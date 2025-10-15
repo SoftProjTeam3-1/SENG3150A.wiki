@@ -17,4 +17,4 @@ Cypress was implemented to run tests due to its use in the industry and ability 
 ## Dashboard
 - Are currently being developed
 
-<img width="745" height="759" alt="image" src="https://github.com/user-attachments/assets/fbc72b0e-62b1-4e00-8984-83c2f7e1e4e8" />
+<img width="745" height="759" alt="image" src="https://github.com/user-attachments/assets/8e5811ed-67f4-451a-95a8-0b75bd4098c3" />
