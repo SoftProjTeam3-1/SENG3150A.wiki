@@ -14,6 +14,8 @@ Cypress was implemented to run tests due to its use in the industry and ability 
 ## Password Reset
 - Currently only sending and verifying the code is working
 - Resetting the password does not currently work on main
+- Mailslurp was used under the seng3150.project1@gmail.com to receive the verification code but is now pout of free uses.
+- Currently Mailslurp works under the dannydavino6@gmail.com account
 ## Dashboard
 - Are currently being developed
 
