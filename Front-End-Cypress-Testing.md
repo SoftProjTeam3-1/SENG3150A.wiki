@@ -1,6 +1,6 @@
 # How the Frontend testing was implemented
 Cypress was implemented to run tests due to its use in the industry and ability to run E2E tests.
-## Cypress Tests Install for Mailslurp
+## Cypress Test Install for Mailslurp
 Some tests require installing mailslurp
 `npm install --save-dev cypress-mailslurp`
 `npx run cypress open`
