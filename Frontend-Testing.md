@@ -1,5 +1,5 @@
 # How the Frontend testing was implemented
-Cypress why?
+Cypress was implemented to run tests due to its use in the industry and ability to run E2E tests.
 
 # User Story E2e tests implemented
 ## Activity Manager
