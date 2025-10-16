@@ -14,7 +14,7 @@ Cypress was implemented to run tests due to its use in the industry and ability 
 2. Run the front end with `npm run dev`.
 3. Run `npm run cypress:report` in another terminal.
 
-# User Story E2e tests implemented
+# User Story E2E tests implemented
 ## Activity Manager
 - Create an Activity
 - Delete an Activity
