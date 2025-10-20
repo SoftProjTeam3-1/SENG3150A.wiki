@@ -15,7 +15,8 @@ Results:
 Of the results generated, there were 48 severe issues. Of these 48 issues, 43 were duplicate use of a string literal, mostly in the PopulateDatabase.java script, which ran before each build to clean the database and reinsert values. The remaining 5 were:
 * Nested function 4 layers deep
 * Random() value generated twice where reuse was possible
-* 
+* A use of 'var' where 'let' or 'const' should be used
+* An inappropriate use of 'void' operator
 
 ***
 
