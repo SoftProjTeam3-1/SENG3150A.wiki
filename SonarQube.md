@@ -11,7 +11,8 @@ Please Note:
 
 ***
 
-Results:
+## Results:
+
 Of the results generated, there were 48 severe issues. Of these 48 issues, 43 were duplicate use of a string literal, mostly in the PopulateDatabase.java script, which ran before each build to clean the database and reinsert values. The remaining 5 were:
 * Nested function 4 layers deep
 * Random() value generated twice where reuse was possible
@@ -23,7 +24,8 @@ Interestingly, SonarQube found no glaring security issues (which is fantastic), 
 
 ***
 
-Evaluation:
+## Evaluation:
+
 SonarQube yielded great insight into the maintainability issues present in our application, returning hundreds of recommendations of varying severity. However, the usefulness of some of these insights was at times questionable. The severity of these issues may also be a tad overexaggerated in this system as the reuse of string literals dominated the high-severity issues. SonarQube also offers a time estimate to fix a given issue, this seems to be exaggerated as well, with fixes that would only take a few simple lines of code to be edited is estimated to take 10-45 minutes. Overall, the amount of information given on the project is substantial, complex and valuable enough to easily warrant the use of this tool in the project. Continual runs of this tool over the course of development, such as before every large update, will greatly enhance maintainability in the future. 
 
 ***
