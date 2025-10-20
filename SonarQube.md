@@ -6,7 +6,20 @@ https://www.freecodecamp.org/news/how-to-improve-your-code-quality-with-sonarqub
 Please Note: 
 * Skip any steps regarding changing any source code such as configuration files, these edits have been made for you and actually differ from the tutorial.
 * Set your sonar_token as an environment variable in your terminal before running the application. 
+* The application should just pick up the sonar_token (at least thats how it works on my machine TwT)
 
+
+***
+
+Results:
+Of the results generated, there were 48 severe issues. Of these 48 issues, 43 were duplicate use of a string literal, mostly in the PopulateDatabase.java script, which ran before each build to clean the database and reinsert values. The remaining 5 were:
+* Nested function 4 layers deep
+* Random() value generated twice where reuse was possible
+* 
+
+***
+
+Evaluation:
 
 ***
 
