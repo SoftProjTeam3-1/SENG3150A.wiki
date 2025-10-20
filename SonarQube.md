@@ -17,10 +17,12 @@ Of the results generated, there were 48 severe issues. Of these 48 issues, 43 we
 * Random() value generated twice where reuse was possible
 * A use of 'var' where 'let' or 'const' should be used
 * An inappropriate use of 'void' operator
+* Method requiring removal or implementation of the UnsupportedOperationException()
 
 ***
 
 Evaluation:
+SonarQube yielded great insight into the maintainability issues present in our application, returning hundreds of recommendations of varying severity. However, the usefulness of some of these insights was at times questionable. The severity of these issues may also be a tad overexaggerated in this system as the reuse of string literals dominated the high-severity issues. SonarQube also offers a time estimate to fix a given issue, this seems to be exaggerated also with fixes that would only take a couple of simple lines of code to be edited is estimated to take 20+ minutes.
 
 ***
 
