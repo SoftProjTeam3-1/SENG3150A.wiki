@@ -30,6 +30,14 @@ Cypress was implemented to run tests due to its use in the industry and ability 
 - Mailslurp was used under the seng3150.project1@gmail.com to receive the verification code but is now pout of free uses.
 - Currently Mailslurp works under the dannydavino6@gmail.com account
 ## Dashboard
-- Are currently being developed
+- Create two Training Sessions
+- Create a Game Session
+- Add Activities to Sessions
+- Reorder Activities
+- Delete Activities
+- Get Total Time of Session
+- Write Notes for a Session
+- Edit Notes for a Session
+- Check if Sessions and Notes Save
 
 <img width="745" height="759" alt="image" src="https://github.com/user-attachments/assets/8e5811ed-67f4-451a-95a8-0b75bd4098c3" />
