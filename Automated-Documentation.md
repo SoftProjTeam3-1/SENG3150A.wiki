@@ -335,8 +335,9 @@ public class UmlOnStartup implements CommandLineRunner {
 }
 ```
 
-A snipit of the exported svg file containg teh class diagram:
+A snipit of the exported svg file containg the class diagram:
 ![diagram](https://drive.google.com/uc?export=view&id=1iIWofqXIQX992ndU9WlcjhnDBAtBA7sx)
+reference: https://drive.google.com/file/d/1iIWofqXIQX992ndU9WlcjhnDBAtBA7sx/view?usp=sharing
 
 ## The impact of PlantUML in our system
 The generated class diagram impacts our system positively. The class diagram allows outside developers to understand how our system connects all by just looking at an image. The benefits of the automation mean that when changes are made to the system, it automatically applies to the diagram; This not only saves time but also allows documentation to stay up to date.
