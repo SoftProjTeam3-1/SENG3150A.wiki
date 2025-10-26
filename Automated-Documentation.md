@@ -1,5 +1,4 @@
 # Automated Documentation
-Context of project...
 
 ## PlantUML Automated Diagram
 PlantUML is a software tool used to generate system diagrams. It is an industry standard to document many different diagrams (Class and Sequence) so that other developers/engineers understand how code functions work as well as how code files connect to one another (relationships). PlantUML was utilized in this project because it looked the most functional and straight forward to use. 
